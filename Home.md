@@ -16,15 +16,15 @@ Boilerplate API provides the following features:
 * Diagnostics endpoint
 * Observability
 
-For using the full benefit of the library, Create a simple asp.net core project and install *EasyApi.AspNetCore.Bootstrap* NuGet package.
+For using the full benefit of the library, Create a simple asp.net core project and install *LittleBlocks.AspNetCore.Bootstrap* NuGet package.
 
 ```cmd
 
-dotnet add package EasyApi.AspNetCore.Bootstrap
+dotnet add package LittleBlocks.AspNetCore.Bootstrap
 
 or
  
-Install-Package EasyApi.AspNetCore.Bootstrap
+Install-Package LittleBlocks.AspNetCore.Bootstrap
 
 ```
 
